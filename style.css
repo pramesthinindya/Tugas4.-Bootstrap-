@@ -1,0 +1,258 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar Styling */
+.navbar-brand span {
+    color: #6c757d;
+}
+
+.nav-link {
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin: 0 10px;
+}
+
+/* Hero Section */
+.hero-card {
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), 
+                url('https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&q=80&w=1920'); /* Ganti dengan gambar Batanes/Filipina */
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    border-radius: 40px;
+    overflow: hidden;
+}
+
+.hero-content h1 {
+    letter-spacing: 15px;
+}
+
+.hero-content h1 span {
+    font-size: 1.5rem;
+    vertical-align: middle;
+    letter-spacing: normal;
+}
+
+/* Feature Cards (Right Side) */
+.feature-card {
+    background: #e9ecef;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    background: #dee2e6;
+}
+
+.icon-box {
+    color: #343a40;
+    min-width: 50px;
+}
+
+/* Stats Section Icons */
+.row .fa-2x {
+    color: #495057;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-card {
+        height: 400px;
+        border-radius: 20px;
+    }
+    .hero-content h1 {
+        font-size: 3rem;
+        letter-spacing: 5px;
+    }
+}
+/* Container Wrapper */
+.destinations-wrapper {
+    background-color: #f1f3f5;
+    border-radius: 30px;
+}
+
+/* Destination Cards */
+.dest-card {
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+    color: white;
+    overflow: hidden;
+}
+
+.dest-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60%;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+}
+
+.price-tag {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    z-index: 2;
+}
+
+.dest-info {
+    position: relative;
+    z-index: 2;
+}
+
+.dest-info h5 {
+    font-size: 1.1rem;
+    margin-bottom: 2px;
+}
+
+.dest-info p {
+    font-size: 0.75rem;
+    margin-bottom: 0;
+    opacity: 0.9;
+}
+
+/* Tour Package Section */
+.package-info-card {
+    background-color: #98a6bb; /* Sesuai warna abu-abu kebiruan di gambar */
+    border-radius: 25px;
+    color: white;
+}
+
+.w-fit {
+    width: fit-content;
+}
+
+.pkg-card {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+.pkg-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    color: white;
+}
+
+.pkg-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(5px);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.pkg-overlay h5 {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+/* Utilitas Panah */
+.nav-arrows .btn {
+    width: 35px;
+    height: 35px;
+    padding: 0;
+    line-height: 35px;
+    margin-left: 5px;
+}
+
+@media (max-width: 768px) {
+    .dest-card {
+        height: 250px;
+    }
+    .pkg-card {
+        height: 300px;
+    }
+}
+
+
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* FOOTER */
+.footer {
+    background: #ffffff;
+    color: #333;
+    padding: 50px 20px;
+    border-top: 2px solid #eee;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 220px;
+    margin: 10px;
+}
+
+.footer-box h3 {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.footer-box p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* LINK */
+.footer-links a {
+    display: block;
+    text-decoration: none;
+    color: #555;
+    margin: 6px 0;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #555;
+    padding-left: 5px;
+}
+
+/* COPYRIGHT */
+.copyright {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 13px;
+    color: #777;
+}
